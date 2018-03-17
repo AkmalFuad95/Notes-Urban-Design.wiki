@@ -7,3 +7,6 @@ Nota2 Berkaitan Urban Design
 
 ********ELEMENT OF URBAN DESIGN********
 1. https://bcamarsharchi525.wordpress.com/2013/03/05/lynchs-five-elements/
+
+********SEJARAH********
+1. http://www.jmm.gov.my/ms/kompleks-sejarah-kota-kuala-kedah
